@@ -1,4 +1,6 @@
 body {
+        background-image: url('../img/m.jpg');
+
     font-family: 'Helvetica Neue', Arial, sans-serif;
     background-color: #ffffff;
     display: flex;
